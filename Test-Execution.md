@@ -1,4 +1,4 @@
-Note, before testing, I had to work out the items in [Touch ups and Bugs]
+Note, before testing, I had to work out the items in [[Touch ups and Bugs]]
 
 The system is driven by test execution by chapters, but that makes it difficult to study results in the current form.
 
