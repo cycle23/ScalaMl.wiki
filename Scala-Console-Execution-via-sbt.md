@@ -129,16 +129,16 @@ minMaxVec <- Try(new MinMaxVector(volatilityVolume))
 normVolatilityVol <- Try(minMaxVec.normalize(0.0, 1.0))
 classifier <- logRegr(normVolatilityVol, priceRatio)
 (testVolatilityVolume, testPriceRatio) <- load(path_test)
-normTestValueVolatility <- minMaxVec.normalize(testVolatilityVolume(volatilityI))
-classVolatility <- classifier.classify(normTestValueVolatility)
-normTestValueVolume <- minMaxVec.normalize(testVolatilityVolume(volumeI))
-classVolume <- classifier.classify(normTestValueVolume)
+normTestValue0 <- minMaxVec.normalize(testVolatilityVolume(0))
+class0 <- classifier.classify(normTestValue0)
+normTestValue1 <- minMaxVec.normalize(testVolatilityVolume(1))
+class1 <- classifier.classify(normTestValue1)
 } 
 yield {
 val stockPrice = normalize(priceRatio)
 displayLabel(stockPrice.get)
 val modelStr = classifier.model.toString
-val result = (s"""${toString2(testVolatilityVolume(volatilityI),normTestValueVolatility,classVolatility)}|\n${toString2(testVolatilityVolume(volumeI),normTestValueVolume,classVolume)}""").stripMargin
+val result = (s"""${toString2(testVolatilityVolume(0),normTestValue0,class0)}|\n${toString2(testVolatilityVolume(1),normTestValue1,class1)}""").stripMargin
 Console.println(s"$modelStr\n$result")
 }
 
