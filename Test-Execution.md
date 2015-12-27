@@ -14,3 +14,10 @@ Or with sbt, simply:
 ```
 sbt "test:test-only *Chap1 -- -t \"Chapter 1 Simple binomial logistic regression\""
 ```
+
+The results are not matching what Chapter 1 text indicates: 
+https://github.com/prnicolas/ScalaMl/issues/9
+
+I was able to add a bit of extra code to create line graphs using the Count monitors to show the learning curve for the error rate, with a direct call to **display** from within **LogisticBinRegression.scala**. 
+
+Experimented with various learning rates but was unable to reproduce the classification of 1 for the first data point in the test set.
