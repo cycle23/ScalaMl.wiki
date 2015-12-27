@@ -5,3 +5,5 @@ https://github.com/cycle23/ScalaMl/tree/touchup-and-bugs
 
 See more info in the pull request:
 https://github.com/cycle23/ScalaMl/pull/1
+
+I continued using that branch for further updates.
