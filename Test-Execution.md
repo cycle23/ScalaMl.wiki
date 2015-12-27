@@ -6,7 +6,7 @@ ScalaTest is being executed with a 50s timeout, so setting debug points is diffi
 
 Executing one test at a time can be performed via the IDE via Edit Configuration on one of the test suites, ie: Chap1.
 
-I changed the _Test kind_ field to _Test name_ and then set _Test Name_ to:
+I changed the **Test kind** field to **Test name** and then set **Test Name** to:
 
 "Chapter 1 Simple binomial logistic regression".
 
