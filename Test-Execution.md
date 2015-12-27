@@ -10,3 +10,7 @@ I changed the **Test kind** field to **Test name** and then set **Test Name** to
 
 "Chapter 1 Simple binomial logistic regression".
 
+Or with sbt, simply:
+```
+sbt "test:test-only *Chap1 -- -t \"Chapter 1 Simple binomial logistic regression\""
+```
